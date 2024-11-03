@@ -30,7 +30,7 @@ This command is similar but gives more information on non web traffic like poten
 
 While following the examples in the articles I found an easy pattern with RATs and FTP traffic with malware making unusual connections while most go to 443. This is found using the Basic+Dns filter. 
 
-I learned that since malware uses command and control servers you can identify them by looking for multiple unusual request to odd domains or IPs. 
+I learned that when malware uses command and control servers you can identify them by looking for multiple unusual requests to odd domains or IPs. 
 
 
 ## Resources: 
